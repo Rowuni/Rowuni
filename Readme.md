@@ -12,9 +12,9 @@
 
 <br>
 
-**Worked previously for:**
+**Worked previously as:**
 
-- <a href="https://www.linkedin.com/company/visionairy"> Visionairy</a> (Nov 2025 - Apr 2026): as a software developer tasked with converting their AI computer vision application, originally designed for Linux, into a Windows/Linux-compatible application. Mostly used Python and Powershell.
+- (Nov 2025 – Apr 2026): Software developer tasked with converting an AI computer vision application, originally designed for Linux, into a Windows/Linux-compatible application. Also migrated its camera drivers to GenICam, a common standard interface. Mostly used Python and PowerShell.
 
 **Working on:**
 
@@ -202,6 +202,6 @@ gantt
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer)
 
 
-<sub> Last updated: November 2026 </sub>
+<sub> Last updated: December 2026 </sub>
 
 </div>
