@@ -14,7 +14,7 @@
 
 **Worked previously as:**
 
-- (Nov 2025 – Apr 2026): Software developer tasked with converting an AI computer vision application, originally designed for Linux, into a Windows/Linux-compatible application. Also migrated its camera drivers to GenICam, a common standard interface. Mostly used Python and PowerShell.
+- (Nov 2025 - Apr 2026): Software developer tasked with converting an AI computer vision application, originally designed for Linux, into a Windows/Linux-compatible application. Also migrated its camera drivers to GenICam, a common standard interface. Mostly used Python and PowerShell.
 
 **Working on:**
 
