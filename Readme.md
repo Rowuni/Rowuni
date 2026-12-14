@@ -1,3 +1,13 @@
+<!--
+Hello there, I see you read the source!
+Since you're curious enough to be here: I'm always open to opportunities, cool projects, and so on.
+
+Reach me about anything at contactrowuni@gmail.com
+Fair warning: my Twitch sponsorships land in the same inbox (mid-sized streamer, surprisingly large pile of emails), so it might take me up to a week to reply.
+
+This README was written by hand, with a bit of AI help to dig up interesting resources. I update it whenever it needs it.
+-->
+
 <div align="left">
 
 ## About Me
@@ -19,8 +29,10 @@
 **Working on:**
 
 - <a href="https://github.com/Rowuni/Q-Ready-Public">Q-Ready</a>: Development of post-quantum-ready software for the analysis and migration of cryptographic assets. As the project lead, I organise the team’s tasks and manage the security of the codebase, whilst also working as a developer. Public version available <a href="https://github.com/Rowuni/Q-Ready-Public">here</a>
-</div>
 
+- <a href="https://github.com/Rowuni/R-Tracker">R-Tracker</a>: Free, local-first job application tracker with AI-powered job search. It generates prompts tailored to your profile and comes with a companion browser extension. Available in English and French on Windows, macOS and Linux.
+
+</div>
 </div>
 
 <br clear="both"/>
