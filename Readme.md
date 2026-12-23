@@ -190,6 +190,7 @@ gantt
     Drone Simulation (Unreal Engine)       :done, 2023-11, 2024-02
     First Leaderboard       :done, 2025-09, 2026-03
     Project Corp       :done, 2026-03, 2026-06
+    R-Tracker    :active, 2026-12, 2027-03
 ```
 
 
